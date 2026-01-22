@@ -80,7 +80,3 @@ python manage.py test
 
 Contributions are welcome. Please open issues or PRs on the repository.
 
-## License
-
-Add a `LICENSE` file if you intend to specify reuse terms.
-
