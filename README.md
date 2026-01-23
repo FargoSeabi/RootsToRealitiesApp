@@ -76,7 +76,4 @@ Run Django tests with:
 python manage.py test
 ```
 
-## Contributing
-
-Contributions are welcome. Please open issues or PRs on the repository.
 
